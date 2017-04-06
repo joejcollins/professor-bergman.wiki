@@ -1,1 +1,1 @@
-[Setup Raspberry Pi](SetupRaspberryPi)
+[Setup Raspberry Pi](Setup Raspberry Pi)
