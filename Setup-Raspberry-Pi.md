@@ -2,4 +2,4 @@
 
 2. Stick the SD card into your laptop.
 
-![SD Card]([[Images/SD-Card.png]])
+![SD Card](Images/SD-Card.png)
