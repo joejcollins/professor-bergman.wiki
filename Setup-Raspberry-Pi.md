@@ -1,3 +1,5 @@
 1. Download and install the [Windows IoT Dashboard](https://developer.microsoft.com/en-us/windows/iot/docs/iotdashboard)
 
-2. 
+2. Stick the SD card into your laptop.
+
+![SD Card]([[Images/SD-Card.png]])
