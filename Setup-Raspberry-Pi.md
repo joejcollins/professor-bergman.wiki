@@ -3,3 +3,7 @@
 2. Stick the SD card into your laptop.
 
 ![SD Card](Images/SD-Card.jpg)
+
+3. Set up new device
+
+4. Put the Micro SD in the Raspberry Pi
