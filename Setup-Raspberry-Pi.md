@@ -6,8 +6,8 @@
 
 3. Set up new device
 
-![SD Card](Images/SetupSD.jpg)
+![SD Card](Images/SetupSD.png)
 
-![SD Card](Images/FlashingSD.jpg)
+![SD Card](Images/FlashingSD.png)
 
 4. Put the Micro SD in the Raspberry Pi and plug in the 
