@@ -11,3 +11,10 @@
 ![SD Card](Images/Flashing-SD.jpg)
 
 4. Put the Micro SD in the Raspberry Pi and plug in the 
+
+5. First boot is the longest whilst Windows sets up, so be patient.
+Attach a screen to the Raspberry Pi so you can see what is going on.
+
+6. May not appear on "My Devices" in which case get the Ethernet IP address from the screen.
+
+7.
